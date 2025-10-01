@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mundo dos Caminhões</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER (centralizado, sem logo) -->
+  <header>
+    <nav class="nav-container">
+      <button class="menu-btn" aria-label="Abrir menu">☰</button>
+      <ul id="mainNav" class="nav-list">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#destaques">Destaques</a></li>
+        <li><a href="#historia">História</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO / INÍCIO -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Mundo dos Caminhões</h1>
+      <p>Estradas, marcas e histórias que movem o Brasil</p>
+      <a class="cta" href="#destaques">Ver destaques</a>
+    </div>
+  </section>
+
+  <!-- DESTAQUES (com imagens) -->
+  <section id="destaques" class="section">
+    <h2>Destaques</h2>
+    <div class="cards">
+      <article class="card">
+        <img src="imagens/caminhao.classico.png" alt="Caminhão clássico na estrada">
+        <div class="card-body">
+          <h3>Caminhões Clássicos</h3>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="imagens/caminhao.classico.png" alt="Cabine moderna de caminhão">
+        <div class="card-body">
+          <h3>Tecnologia Atual</h3>
+          <p>Conectividade, conforto e eficiência em cabines modernas.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <img src="imagens/caminhao.eletrico.png" alt="Caminhões elétricos na estrada">
+        <div class="card-body">
+          <h3>O Futuro</h3>
+          <p>Caminhões elétricos e autônomos transformando as rotas.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HISTÓRIA -->
+  <section id="historia" class="section">
+    <h2>História dos Caminhões</h2>
+    <p>Da tração a vapor às modernas unidades elétricas — um resumo das etapas principais.</p>
+
+    <ul class="timeline">
+      <li><strong>1896</strong> — Primeiro caminhão a gasolina (Daimler).</li>
+      <li><strong>1950</strong> — Popularização do transporte rodoviário de cargas.</li>
+      <li><strong>2000+</strong> — Eficiência, telemetria e eletrificação.</li>
+    </ul>
+  </section>
+
+  <!-- CONTATO (formulário completo) -->
+  <section id="contato" class="section contato-fundo">
+    <div class="contato-card">
+      <h2>Contato</h2>
+      <p>Tem histórias, fotos ou dúvidas? Envie pra gente.</p>
+
+      <form id="contatoForm" class="formulario" novalidate>
+        <div class="form-row">
+          <label for="nome">Nome *</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome completo" required>
+        </div>
+
+        <div class="form-row">
+          <label for="email">E-mail *</label>
+          <input id="email" name="email" type="email" placeholder="seu@exemplo.com" required>
+        </div>
+
+        <div class="form-row">
+          <label for="assunto">Assunto</label>
+          <input id="assunto" name="assunto" type="text" placeholder="Ex.: Foto da boleia">
+        </div>
+
+        <div class="form-row">
+          <label for="mensagem">Mensagem *</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-submit">Enviar mensagem</button>
+        </div>
+      </form>
+
+      <!-- feedback de envio será inserido dinamicamente pelo script -->
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer>
+    <p>© <span id="ano"></span> Mundo dos Caminhões — Feito para quem vive na estrada</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
